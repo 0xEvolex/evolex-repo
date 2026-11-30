@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "app": {
-    "version": "0.1.1",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/aura-v0.1.1/SroAura-Setup-0.1.1.exe",
-    "sha256": "7f6a3d02958341b656e7e32d6810326616c814ad8c29b370e2f420c79d0938d7",
-    "size": 63285912,
-    "notes": "Buffs are read on clients that draw the icon frame olive or grey instead of black (e.g. Pirate Odyssey). Dark scenery under an empty buff row no longer moves the bar."
+    "version": "0.1.2",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/aura-v0.1.2/SroAura-Setup-0.1.2.exe",
+    "sha256": "643c463e2bd62c5e8f11103651f1300e58856d9a9b18dcbd3360bf2da06b2a4e",
+    "size": 63314483,
+    "notes": "Debuffs on clients with a pink debuff ring (Pirate Odyssey) are read, also a single debuff like Frostbite with a blue-grey frame."
   }
 }

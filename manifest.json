@@ -87,14 +87,14 @@
   "SRO Aura": {
     "product-name": "SRO Aura",
     "file-description": "SRO Aura - Buff overlay for Silkroad Online",
-    "file-version": "0.1.1.0",
-    "product-version": "0.1.1.0",
+    "file-version": "0.1.2.0",
+    "product-version": "0.1.2.0",
     "company-name": "Evolex",
     "copyright": "© Evolex 2026",
     "trademarks": "SRO Aura is a trademark of Evolex.",
-    "app_directory": "https://github.com/0xEvolex/evolex-repo/releases/tag/aura-v0.1.1",
-    "app_download": "https://github.com/0xEvolex/evolex-repo/releases/download/aura-v0.1.1/SroAura-Setup-0.1.1.exe",
-    "sha256": "7f6a3d02958341b656e7e32d6810326616c814ad8c29b370e2f420c79d0938d7",
+    "app_directory": "https://github.com/0xEvolex/evolex-repo/releases/tag/aura-v0.1.2",
+    "app_download": "https://github.com/0xEvolex/evolex-repo/releases/download/aura-v0.1.2/SroAura-Setup-0.1.2.exe",
+    "sha256": "643c463e2bd62c5e8f11103651f1300e58856d9a9b18dcbd3360bf2da06b2a4e",
     "notes": "Reads the buff bar from the screen and shows your chosen buffs in your own bars."
   }
 }
