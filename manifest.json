@@ -83,5 +83,18 @@
     "app_download": "https://github.com/0xEvolex/evolex-repo/releases/latest/download/SailorCompanion-Setup.exe",
     "sha256": "35be4b391955c5253e38419a039eabdd141c9d33fddb14400153c3bde3861fca",
     "notes": "Installs and updates Sailor Events, SRO Hider, SRO Sleep and Sailor Fixer from one place."
+  },
+  "SRO Aura": {
+    "product-name": "SRO Aura",
+    "file-description": "SRO Aura - Buff overlay for Silkroad Online",
+    "file-version": "0.1.1.0",
+    "product-version": "0.1.1.0",
+    "company-name": "Evolex",
+    "copyright": "© Evolex 2026",
+    "trademarks": "SRO Aura is a trademark of Evolex.",
+    "app_directory": "https://github.com/0xEvolex/evolex-repo/releases/tag/aura-v0.1.1",
+    "app_download": "https://github.com/0xEvolex/evolex-repo/releases/download/aura-v0.1.1/SroAura-Setup-0.1.1.exe",
+    "sha256": "7f6a3d02958341b656e7e32d6810326616c814ad8c29b370e2f420c79d0938d7",
+    "notes": "Reads the buff bar from the screen and shows your chosen buffs in your own bars."
   }
 }
