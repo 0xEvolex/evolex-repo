@@ -38,13 +38,14 @@
   "Sailor Fixer": {
     "product-name": "Sailor Fixer",
     "file-description": "Sailor Fixer - Fix common Windows issues!",
-    "file-version": "2.2.1.0",
-    "product-version": "2.2.1.0",
+    "file-version": "3.0.0.0",
+    "product-version": "3.0.0.0",
     "company-name": "Evolex & Luminescence",
     "copyright": "© Evolex & Luminescence 2025-2026",
     "trademarks": "Sailor Fixer is a trademark of Evolex & Luminescence.",
     "app_directory": "https://github.com/0xEvolex/evolex-repo/tree/main/sailor-fixer",
     "app_download": "https://raw.githubusercontent.com/0xEvolex/evolex-repo/main/sailor-fixer/Sailor%20Fixer.exe",
+    "sha256": "4de75147fe1e931327aa4087591847546dff83f98c798ff33efaf58bdcaad44e",
     "notes": "Will help you fix common issues with the Sailor Online game client."
   },
   "Sailor Events": {
