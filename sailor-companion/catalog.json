@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "app": {
-    "version": "1.0.4",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.4/SailorCompanion-Setup-1.0.4.exe",
-    "sha256": "4467037c86935447d6ec4d6c256d6fd8aad4e95896aa741fd21cc007df5263b5",
-    "size": 47136040,
-    "notes": "Settings › About no longer shows the affiliation note. Hider 2.1.1 explains why a hide or show failed."
+    "version": "1.0.5",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.5/SailorCompanion-Setup-1.0.5.exe",
+    "sha256": "e65ac3e0daf607927e86a60297bc8c12328be9ff9f07fb4bc8bcfa327bfd4eab",
+    "size": 47146871,
+    "notes": "Sleep: minimizing a parked game again (Win+M) no longer counts as a crash; a closed client is always announced; an old shutdown timer no longer comes back after a restart. Events: the overlay follows the next event's server and drops its hover controls when hidden; outcomes with the same reward note share one line. Startup warnings (e.g. a locked settings file) now show."
   },
   "modules": [
     {
