@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "app": {
-    "version": "1.0.3",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.3/SailorCompanion-Setup-1.0.3.exe",
-    "sha256": "35be4b391955c5253e38419a039eabdd141c9d33fddb14400153c3bde3861fca",
-    "size": 47140715,
-    "notes": "Sailor Fixer 2.2.0 starts in managed mode: Companion handles its updates."
+    "version": "1.0.4",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.4/SailorCompanion-Setup-1.0.4.exe",
+    "sha256": "4467037c86935447d6ec4d6c256d6fd8aad4e95896aa741fd21cc007df5263b5",
+    "size": 47136040,
+    "notes": "Settings › About no longer shows the affiliation note. Hider 2.1.1 explains why a hide or show failed."
   },
   "modules": [
     {
