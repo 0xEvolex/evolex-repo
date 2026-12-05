@@ -61,6 +61,3 @@ the version and, for Sailor Fixer, the support file it creates.
 
 Licensed under [Creative Commons BY-NC-ND 4.0](LICENSE). You may share the files unchanged and
 with attribution, but not for commercial use and not in modified form.
-
-Silkroad Online and Sailor Online are the property of their respective owners. These tools are
-independent and not affiliated with or endorsed by them.
