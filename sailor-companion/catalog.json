@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "serial": 1796563732,
+  "serial": 1796563853,
   "app": {
-    "version": "1.0.5",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.5/SailorCompanion-Setup-1.0.5.exe",
-    "sha256": "e65ac3e0daf607927e86a60297bc8c12328be9ff9f07fb4bc8bcfa327bfd4eab",
-    "size": 47146871,
-    "notes": "Sleep: minimizing a parked game again (Win+M) no longer counts as a crash; a closed client is always announced; an old shutdown timer no longer comes back after a restart. Events: the overlay follows the next event's server and drops its hover controls when hidden; outcomes with the same reward note share one line. Startup warnings (e.g. a locked settings file) now show."
+    "version": "1.0.6",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.6/SailorCompanion-Setup-1.0.6.exe",
+    "sha256": "b145986eb747a10523bfa48e4f4de48d3131bd29972945129183495e89b5b2bf",
+    "size": 47147178,
+    "notes": "Sleep: a short freeze no longer rings 'can't see' hours later; a frozen client rings after 2 minutes; minimized or hidden clients come back to the right place. Events: details are shown only for the server they are written for; reminders survive restarts and clock changes; a broken schedule file shows as refused, not offline. Hider no longer freezes Companion when Windows refuses. Companion starts even when antivirus briefly locks its settings."
   },
   "modules": [
     {
