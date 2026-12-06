@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "format": {
     "events": "Keyed by event id. 'name' matches the event name in sailor-events/events.json.",
+    "servers": "Server ids the entry is for (ad = Arabian Dawn 130 cap, po = Pirate Odyssey 90 cap); omitted = every server. A server with no entry for an event shows no details.",
     "kind": "arena | unique | pve | trade | siege | reset | seasonal",
     "summary": "One sentence for compact views.",
     "description": "Paragraphs, in order.",
@@ -65,6 +66,7 @@
   "events": {
     "roc": {
       "name": "Roc",
+      "servers": ["ad"],
       "kind": "unique",
       "summary": "Weekly boss in Roc Mountain: beat Roc, then its stronger form Deathbone.",
       "description": ["Roc is a weekly unique boss in Roc Mountain. Defeat Roc, then its stronger form Deathbone, for valuable drops.", "- Move to the Gate of Ruler in Roc Mountain.", "- Buy a key to enter its lair.", "- Enter the lair quickly as the gate will only stay open for 10 minutes.", "- Once you're inside make sure to move to not be kicked out by the AFK system."],
@@ -100,6 +102,7 @@
     },
     "medusa": {
       "name": "Medusa",
+      "servers": ["ad"],
       "kind": "unique",
       "summary": "Unique boss in Jangan Cave: clear her guardians, then face Medusa.",
       "description": ["Medusa is a unique boss inside the Qin Shi Tomb, otherwise known as Jangan Cave.", "- Move to the Gate of Sarin Tribe in the Qin Shi Tomb at the center of level B4.", "- Enter her lair quickly as the gate will only stay open for 10 minutes.", "Once inside four Guardians are at the end of each arm of the cross:", "- North is JeonUk The Black Tortoise", "- South is YumJae The Red Hawk", "- West is TaeHo The Blue Dragon", "- East is SoHaow The White Tiger", "- Once they are defeated Shinmoo: The Man of Flames spawns in the SW corner of the center room.", "Upon defeating Shinmoo you can enter B6, kill a couple of more guardians and face Medusa!"],
@@ -119,6 +122,7 @@
     },
     "moon-gem": {
       "name": "Moon Gem",
+      "servers": ["ad"],
       "kind": "pve",
       "summary": "Get Moon Pots from Event So-Ok, then trade 1 pot + 10 Moon Gems for a reward.",
       "description": [
@@ -139,6 +143,7 @@
     },
     "clash-of-the-gods": {
       "name": "Clash of the Gods",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "Team PvP: kill the three Egyptian Gods and Mummy waves for points.",
       "description": [
@@ -158,6 +163,7 @@
     },
     "poison-temple": {
       "name": "Poison Temple",
+      "servers": ["ad"],
       "kind": "unique",
       "summary": "Job-only area where three uniques spawn at once.",
       "description": [
@@ -181,6 +187,7 @@
     },
     "sailors-clash": {
       "name": "Sailors Clash",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "A team-based PvP arena event on a large scale. Claim boxes to win!",
       "description": ["A team PvP arena event.", "Loot boxes spawn three times during the match: at 09:30 (right at the start), 06:20 and 03:10 on the match timer.", "Strategy: be near the boxes at those times. Winning the fight around a box is often worth more than chasing kills."],
@@ -193,6 +200,7 @@
     },
     "unique-clash": {
       "name": "Unique Clash",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "A team-based PvP arena event on a large scale, focus down uniques to win!",
       "description": ["A team PvP arena event with unique monsters on the map.", "Strategy: fight for the uniques as a team. A split team often loses both the unique and the fight."],
@@ -205,6 +213,7 @@
     },
     "styria-clash": {
       "name": "Styria Clash",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "Job-themed team PvP arena; Traders & Hunters vs. Thieves!",
       "description": ["A job-themed team PvP arena event. Wear your job suit.", "Loot boxes spawn three times during the match: at 09:30 (right at the start), 06:20 and 03:10 on the match timer.", "Strategy: be near the boxes at those times. Winning the fight around a box is often worth more than chasing kills."],
@@ -217,6 +226,7 @@
     },
     "carnage-arena": {
       "name": "Carnage Arena",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "Slaughter your enemies in a massive solo deathmatch!",
       "description": ["A free-for-all PvP arena. Everyone fights alone, and each kill earns bonus rewards on top of the match result.", "Strategy: join fights that have already started and finish weakened players. Staying alive longer gives you more chances to score."],
@@ -230,6 +240,7 @@
     },
     "carnage-party": {
       "name": "Carnage Party",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "Jump in and prove your team-play prowess in a 4v4 free-for-all!",
       "description": ["A team PvP arena where the game puts you into a random team, so you need no party.", "Every team has 2 CH and 2 EU players.", "Strategy: you meet your team at the start, so agree on a target quickly and stay together."],
@@ -242,6 +253,7 @@
     },
     "ghost-hunt": {
       "name": "Ghost Hunt",
+      "servers": ["ad"],
       "kind": "pve",
       "summary": "Form parties, defend positions, and hunt ghosts in a massive team deathmatch!",
       "description": [
@@ -258,6 +270,7 @@
     },
     "ba-random": {
       "name": "BA Random",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "Dive in and fight, no preparation needed!",
       "description": ["Battle Arena where the game puts you into a random team.", "Good when you have no party: register alone and play."],
@@ -270,6 +283,7 @@
     },
     "ba-party": {
       "name": "BA Party",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "Form your own party ahead of time and join the fun!",
       "description": ["Battle Arena where you enter with your own party.", "Strategy: a party that plays together often wins against random teams, so agree on roles before the match."],
@@ -282,6 +296,7 @@
     },
     "ba-guild": {
       "name": "BA Guild",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "Gather your guild and prove your strength!",
       "description": ["Battle Arena where you enter with your guild.", "The Guild Master or a deputy registers the members, so be online and ready before registration closes."],
@@ -294,6 +309,7 @@
     },
     "ba-flag": {
       "name": "BA Flag",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "Fight your enemies and capture the flag!",
       "description": ["Battle Arena in capture-the-flag mode.", "Strategy: split your team into attackers and defenders, so your own flag is never left alone."],
@@ -306,6 +322,7 @@
     },
     "ba-job": {
       "name": "BA Job",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "Battle Arena in Job Mode, equip your suit!",
       "description": ["Battle Arena in job-themed mode. Wear your job suit."],
@@ -318,6 +335,7 @@
     },
     "sa-solo": {
       "name": "SA Solo",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "Solo Survival Arena; show them who's strongest!",
       "description": ["Survival Arena where you fight alone.", "Each season grants rewards for up to 40 games. The limit carries over to the next season."],
@@ -331,6 +349,7 @@
     },
     "sa-party": {
       "name": "SA Party",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "Party Survival Arena; party up and dominate!",
       "description": ["Survival Arena where you fight with your party.", "Each season grants rewards for up to 40 games. The limit carries over to the next season."],
@@ -343,6 +362,7 @@
     },
     "anubis-isis": {
       "name": "Anubis & Isis",
+      "servers": ["ad"],
       "kind": "unique",
       "summary": "Job Temple bosses Anubis and Isis; entrance at Salt Post in Alexandria.",
       "description": ["A Job Temple unique boss encounter with Anubis and Isis. Wear your job suit.", "The Job Temple entrance is at Salt Post in Alexandria."],
@@ -362,6 +382,7 @@
     },
     "selket-neith": {
       "name": "Selket & Neith",
+      "servers": ["ad"],
       "kind": "unique",
       "summary": "Job Temple bosses Selket and Neith; entrance at Salt Post in Alexandria.",
       "description": ["A Job Temple unique boss encounter with Selket and Neith. Wear your job suit.", "The Job Temple entrance is at Salt Post in Alexandria."],
@@ -381,6 +402,7 @@
     },
     "haroeris-seth": {
       "name": "Haroeris & Seth",
+      "servers": ["ad"],
       "kind": "unique",
       "summary": "Job Temple: two Egyptian uniques of rising difficulty.",
       "description": ["A Job Temple encounter with three shadow uniques of rising difficulty: Shadow Eris, Shadow Haroeris and Shadow Seth. Wear your job suit.", "The Job Temple entrance is at Salt Post in Alexandria.", "Strategy: save potions and your strongest skills for the last boss."],
@@ -418,6 +440,7 @@
     },
     "fortress-war": {
       "name": "Fortress War",
+      "servers": ["ad"],
       "kind": "siege",
       "summary": "Weekly guild siege: conquer a fortress and collect its towns' tax.",
       "description": [
@@ -430,6 +453,7 @@
     },
     "capture-the-flag": {
       "name": "Capture the Flag",
+      "servers": ["ad"],
       "kind": "arena",
       "summary": "Capture-the-flag PvP for beginners!",
       "description": ["A capture-the-flag PvP event only for characters from level 60 to 120.", "Trade 10 Ice Trophies at Event So-Ok for one random reward."],
@@ -465,6 +489,7 @@
     },
     "special-trade-1h": {
       "name": "Special Trade (1 hour)",
+      "servers": ["ad"],
       "kind": "trade",
       "summary": "All special trade routes are open for an hour.",
       "description": [
@@ -477,6 +502,7 @@
     },
     "special-trade-2h": {
       "name": "Special Trade (2 hours)",
+      "servers": ["ad"],
       "kind": "trade",
       "summary": "All special trade routes are open for two hours.",
       "description": [
@@ -489,6 +515,7 @@
     },
     "fence-trade": {
       "name": "Fence Trade",
+      "servers": ["ad"],
       "kind": "trade",
       "summary": "Special Trade for thieves, jump into Thief Town!",
       "description": [
@@ -501,6 +528,7 @@
     },
     "calendar-reset": {
       "name": "Calendar Reset",
+      "servers": ["ad"],
       "kind": "reset",
       "summary": "The attendance calendar can be claimed again.",
       "description": ["The Attendance Reward Calendar resets once a day and can be claimed again.", "Claim it every day: once the calendar ends, its rewards can no longer be claimed."],
@@ -509,6 +537,7 @@
     },
     "genie-reset": {
       "name": "Genie Reset",
+      "servers": ["ad"],
       "kind": "reset",
       "summary": "The daily Genie Quest resets.",
       "description": ["Genie Reset resets the Genie Quest and the Genie Quest Manager. It is a daily quest that helps you gear up.", "The reward depends on your level, from D11 Egyptian equipment at level 71 up to D12/D13 Legend equipment at level 111-130.", "If you outlevel the quest, you may have to abandon it and take it again."],
@@ -525,6 +554,7 @@
     },
     "balloon-carnival": {
       "name": "Balloon Carnival",
+      "servers": ["ad"],
       "kind": "seasonal",
       "summary": "Collect Rubber Pieces from monsters and trade them with Jooa.",
       "description": [
@@ -536,13 +566,6 @@
       "rewardNotes": ["See the event page for the full list.", "All rewards except Avatar and Pet expire when the event ends (May 31st)."],
       "links": [{ "label": "Balloon Carnival event page", "url": "https://pe.sailor-online.com/en/knowledgebase/balloon-carnival-event" }],
       "requirements": { "register": "Carnival Manager Jooa", "notes": ["Speak to Jooa in any town during the event to get Balloons."] }
-    },
-    "test-event": {
-      "name": "Test Event",
-      "kind": "pve",
-      "summary": "Placeholder that tests the Pirate Odyssey schedule. Not a real game event.",
-      "description": ["Placeholder that tests the Pirate Odyssey schedule. Not a real game event."],
-      "rewards": {}
     }
   }
 }
