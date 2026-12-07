@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "serial": 1796596831,
+  "serial": 1796628471,
   "app": {
     "version": "1.0.6",
     "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.6/SailorCompanion-Setup-1.0.6.exe",
@@ -66,10 +66,10 @@
       "name": "Sailor Fixer",
       "author": "Evolex & Luminescence",
       "description": "Fixes common Silkroad client problems in a few clicks.",
-      "version": "2.2.1",
-      "url": "fixer-2.2.1.zip",
-      "sha256": "6fd684ca18236011164a547af1d6dfb449d807846d123e04880b90273d821e87",
-      "size": 23379931,
+      "version": "3.1.1",
+      "url": "fixer-3.1.1.zip",
+      "sha256": "55bf4cb16e1d9a7361814447518d264a565f029ad0ad4b56d36818f764f69967",
+      "size": 26876696,
       "minHostVersion": "0.1.0",
       "requiresAdmin": true,
       "permissions": [
