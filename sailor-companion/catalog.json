@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "serial": 1796806176,
+  "serial": 1796806356,
   "app": {
-    "version": "1.0.7",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.7/SailorCompanion-Setup-1.0.7.exe",
-    "sha256": "e99724007f14cf93f8916b8b753ca4fc11a3f4ce450841e9157c50f31ad9c12f",
-    "size": 47140422,
-    "notes": "Companion: a second start while it is still loading now opens the window; if Sailor Fixer cannot start, a message says why; a window saved on a larger monitor fits the screen again; leftover module folders are cleaned up at start; the Start with Windows switch shows its real state."
+    "version": "1.0.8",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.8/SailorCompanion-Setup-1.0.8.exe",
+    "sha256": "83d9320a928469573c48b9e08450d01ffaae00def889a10074dbe53a099fa0f5",
+    "size": 47144179,
+    "notes": "Companion: if another program holds the module list, Uninstall and Keep it say so on the row instead of failing silently; a damaged module settings file no longer overwrites its backup; a module list locked at start is left alone instead of being replaced by an older copy."
   },
   "modules": [
     {
