@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "serial": 1796799585,
+  "serial": 1796799754,
   "app": {
-    "version": "1.0.6",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.6/SailorCompanion-Setup-1.0.6.exe",
-    "sha256": "b145986eb747a10523bfa48e4f4de48d3131bd29972945129183495e89b5b2bf",
-    "size": 47147178,
-    "notes": "Sleep: a short freeze no longer rings 'can't see' hours later; a frozen client rings after 2 minutes; minimized or hidden clients come back to the right place. Events: details are shown only for the server they are written for; reminders survive restarts and clock changes; a broken schedule file shows as refused, not offline. Hider no longer freezes Companion when Windows refuses. Companion starts even when antivirus briefly locks its settings."
+    "version": "1.0.7",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.7/SailorCompanion-Setup-1.0.7.exe",
+    "sha256": "e99724007f14cf93f8916b8b753ca4fc11a3f4ce450841e9157c50f31ad9c12f",
+    "size": 47140422,
+    "notes": "Companion: a second start while it is still loading now opens the window; if Sailor Fixer cannot start, a message says why; a window saved on a larger monitor fits the screen again; leftover module folders are cleaned up at start; the Start with Windows switch shows its real state."
   },
   "modules": [
     {
