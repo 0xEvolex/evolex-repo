@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "serial": 1797071736,
+  "serial": 1797115238,
   "app": {
     "version": "1.0.9",
     "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.9/SailorCompanion-Setup-1.0.9.exe",
@@ -14,10 +14,10 @@
       "name": "Sailor Events",
       "author": "Evolex",
       "description": "Event timers, spoken reminders and an in-game overlay for Arabian Dawn and Pirate Odyssey.",
-      "version": "3.5.3",
-      "url": "events-3.5.3.zip",
-      "sha256": "a9b452cd46b52347b54095bb438b778a2c9d42abd2677fde75ff9f9d51a28e89",
-      "size": 2553807,
+      "version": "3.5.4",
+      "url": "events-3.5.4.zip",
+      "sha256": "91571d1ddddc194d669b707bb1226afaad832f9b7e8bb7aaa341dd2d96f9ec4a",
+      "size": 2553859,
       "minHostVersion": "1.0.0",
       "requiresAdmin": false,
       "permissions": [
