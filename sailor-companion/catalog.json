@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "serial": 1797071645,
+  "serial": 1797071736,
   "app": {
-    "version": "1.0.8",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.8/SailorCompanion-Setup-1.0.8.exe",
-    "sha256": "83d9320a928469573c48b9e08450d01ffaae00def889a10074dbe53a099fa0f5",
-    "size": 47144179,
-    "notes": "Companion: if another program holds the module list, Uninstall and Keep it say so on the row instead of failing silently; a damaged module settings file no longer overwrites its backup; a module list locked at start is left alone instead of being replaced by an older copy."
+    "version": "1.0.9",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.9/SailorCompanion-Setup-1.0.9.exe",
+    "sha256": "c5486709dded9a9019dc5c0992418bce6005884001259ddbfc5aa5af87c99898",
+    "size": 47147337,
+    "notes": "The overlay no longer drifts left on hover. Safer settings saves, reminder and catalog fixes, and Sleep no longer shuts down the PC while another game client is running."
   },
   "modules": [
     {
