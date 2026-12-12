@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "serial": 1796806356,
+  "serial": 1797071645,
   "app": {
     "version": "1.0.8",
     "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.8/SailorCompanion-Setup-1.0.8.exe",
@@ -14,10 +14,10 @@
       "name": "Sailor Events",
       "author": "Evolex",
       "description": "Event timers, spoken reminders and an in-game overlay for Arabian Dawn and Pirate Odyssey.",
-      "version": "3.5.2",
-      "url": "events-3.5.2.zip",
-      "sha256": "2e6de00c524187bef668c165bd21bc0c1d8c2f5ab32ccdd39ec97b251648cf08",
-      "size": 2553530,
+      "version": "3.5.3",
+      "url": "events-3.5.3.zip",
+      "sha256": "a9b452cd46b52347b54095bb438b778a2c9d42abd2677fde75ff9f9d51a28e89",
+      "size": 2553807,
       "minHostVersion": "1.0.0",
       "requiresAdmin": false,
       "permissions": [
@@ -48,10 +48,10 @@
       "name": "SRO Sleep",
       "author": "Evolex",
       "description": "Wakes you with an alarm when the game disconnects, your character dies or the client crashes.",
-      "version": "2.5.3",
-      "url": "sleep-2.5.3.zip",
-      "sha256": "847457c23676dc068123738838d924d87ddc3afdfcfc5d6920a03448f76763d7",
-      "size": 152944,
+      "version": "2.5.4",
+      "url": "sleep-2.5.4.zip",
+      "sha256": "a8b0d76de3f229546d701144290057a15f3ae6726f3a6d85721cc43246d1bb19",
+      "size": 153272,
       "minHostVersion": "1.0.0",
       "requiresAdmin": false,
       "permissions": [
