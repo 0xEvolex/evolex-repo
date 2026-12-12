@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "serial": 1797117138,
+  "serial": 1797117216,
   "app": {
-    "version": "1.0.9",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.9/SailorCompanion-Setup-1.0.9.exe",
-    "sha256": "c5486709dded9a9019dc5c0992418bce6005884001259ddbfc5aa5af87c99898",
-    "size": 47147337,
-    "notes": "The overlay no longer drifts left on hover. Safer settings saves, reminder and catalog fixes, and Sleep no longer shuts down the PC while another game client is running."
+    "version": "1.0.10",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.10/SailorCompanion-Setup-1.0.10.exe",
+    "sha256": "ef792ea7ae7aeb20f17edb4daf304e5e8e4a3075b01ccd9384540afc0ae65997",
+    "size": 47147570,
+    "notes": "Events lists the events you follow first and the rest below. Gentler schedule checks when GitHub is busy, and steadier settings loading."
   },
   "modules": [
     {
