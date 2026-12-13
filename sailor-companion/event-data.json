@@ -566,6 +566,509 @@
       "rewardNotes": ["See the event page for the full list.", "All rewards except Avatar and Pet expire when the event ends (May 31st)."],
       "links": [{ "label": "Balloon Carnival event page", "url": "https://pe.sailor-online.com/en/knowledgebase/balloon-carnival-event" }],
       "requirements": { "register": "Carnival Manager Jooa", "notes": ["Speak to Jooa in any town during the event to get Balloons."] }
+    },
+    "roc-po": {
+      "name": "Roc",
+      "servers": ["po"],
+      "kind": "unique",
+      "summary": "Weekly boss in Roc Mountain: beat Roc, then its stronger form Deathbone.",
+      "description": ["Roc is a weekly unique boss in Roc Mountain. Defeat Roc, then its stronger form Deathbone, for valuable drops.", "- Move to the Gate of Ruler in Roc Mountain.", "- Buy a key to enter its lair.", "- Enter the lair quickly as the gate will only stay open for 10 minutes.", "- Once you're inside make sure to move to not be kicked out by the AFK system."],
+      "rewards": {
+        "roc": [
+          { "item": "wheel-item", "count": 10 },
+          { "item": "gold-pile", "count": 10 },
+          { "item": "magic-pop-card", "count": 10 },
+          { "item": "premium-magic-pop-card", "count": 6 },
+          { "item": "roc-set" },
+          { "item": "wheel-of-fate", "count": 3, "delivery": "inventory" },
+          { "item": "sailor-points", "count": 150, "delivery": "inventory" }
+        ],
+        "deathbone": [
+          { "item": "d14-magic-item", "count": 2 },
+          { "item": "d13-legend-item", "count": 3 },
+          { "item": "d13-rare-item", "count": 4 },
+          { "item": "d13-special-awaken-stone-weapon" },
+          { "item": "d13-special-awaken-stone-shield" },
+          { "item": "wheel-item", "count": 20 },
+          { "item": "gold-pile", "count": 16 },
+          { "item": "trigger-scroll" },
+          { "item": "dodging-scroll" },
+          { "item": "hit-scroll" },
+          { "item": "magic-pop-card", "count": 10 },
+          { "item": "premium-magic-pop-card", "count": 6 },
+          { "item": "demon-shaitan-avatar", "count": 6, "note": "Random parts." },
+          { "item": "wheel-of-fate", "count": 3, "delivery": "inventory" },
+          { "item": "sailor-points", "count": 150, "delivery": "inventory" }
+        ]
+      },
+      "requirements": { "notes": ["Move to Gate of Ruler in Roc Mountain and buy a key to enter its lair.", "Gate of Ruler is only open for a short time."] }
+    },
+    "medusa-po": {
+      "name": "Medusa",
+      "servers": ["po"],
+      "kind": "unique",
+      "summary": "Unique boss in Jangan Cave: clear her guardians, then face Medusa.",
+      "description": ["Medusa is a unique boss inside the Qin Shi Tomb, otherwise known as Jangan Cave.", "- Move to the Gate of Sarin Tribe in the Qin Shi Tomb at the center of level B4.", "- Enter her lair quickly as the gate will only stay open for 10 minutes.", "Once inside four Guardians are at the end of each arm of the cross:", "- North is JeonUk The Black Tortoise", "- South is YumJae The Red Hawk", "- West is TaeHo The Blue Dragon", "- East is SoHaow The White Tiger", "- Once they are defeated Shinmoo: The Man of Flames spawns in the SW corner of the center room.", "Upon defeating Shinmoo you can enter B6, kill a couple of more guardians and face Medusa!"],
+      "rewards": {
+        "medusa": [
+          { "item": "d13-special-awaken-stone" },
+          { "item": "gold-pile", "count": 8 },
+          { "item": "rare-egyptian-a", "chance": 0.5 },
+          { "item": "magic-pop-card", "count": 10 },
+          { "item": "premium-magic-pop-card", "count": 6 },
+          { "item": "d10-items" },
+          { "item": "wheel-of-fate", "delivery": "inventory" },
+          { "item": "silver-silk", "count": 100, "delivery": "inventory" }
+        ]
+      },
+      "requirements": { "notes": ["Enter the Gate of Sarin Tribe and defeat all her guardians to spawn Medusa.", "Gate of Sarin Tribe is only open for a short time."] }
+    },
+    "moon-gem-po": {
+      "name": "Moon Gem",
+      "servers": ["po"],
+      "kind": "pve",
+      "summary": "Get Moon Pots from Event So-Ok, then trade 1 pot + 10 Moon Gems for a reward.",
+      "description": [
+        "Every hour from xx:50 to xx:00, Event So-Ok in every town gives out 1 to 10 Moon Pots at random.",
+        "Monsters drop Moon Gems. Trade 1 Moon Pot and 10 Moon Gems for one reward. Moon Gems also work as Vigor Potions.",
+        "Collect gems while you hunt anyway, and be in town at xx:50 to pick up your pots."
+      ],
+      "rewards": {
+        "black-moon": [
+          { "item": "trigger-scroll" }, { "item": "dodging-scroll" }, { "item": "hit-scroll" }, { "item": "sp-scroll" },
+          { "item": "magic-pop-card" }, { "item": "pandoras-box" }, { "item": "berserker-potion" }, { "item": "flowers" }
+        ],
+        "red-moon": [
+          { "item": "int-scroll" }, { "item": "str-scroll" }, { "item": "pandoras-box" }, { "item": "monster-summon-scroll" }, { "item": "instant-res-scroll" }
+        ]
+      },
+      "requirements": { "register": "Event So-Ok", "notes": ["Speak to Event So-Ok in any town during the event to get Moon Pots."] }
+    },
+    "clash-of-the-gods-po": {
+      "name": "Clash of the Gods",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "Team PvP: kill the three Egyptian Gods and Mummy waves for points.",
+      "description": [
+        "A team PvP arena around three Egyptian God uniques (Anput, Satis and Wadjet) and waves of Mummy elites.",
+        "Points: a God kill gives 100 points to the player and their team, a Mummy 2 points, an enemy player 1 point.",
+        "When the first Anput spawns, 40 Mummies spawn in each team's zone. At 10, 5 and 2 minutes left, 40 more spawn in the losing team's zone.",
+        "Strategy: one God is worth 100 player kills, so the team that takes the uniques wins. The Mummy waves help a losing team catch up, so a leading team should not stop scoring."
+      ],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 10 }, { "item": "coin-of-courage", "count": 7 }],
+        "draw": [{ "item": "diamond-coin", "count": 6 }, { "item": "coin-of-courage", "count": 4 }],
+        "defeat": [{ "item": "diamond-coin", "count": 6 }, { "item": "coin-of-courage", "count": 4 }],
+        "unique": [{ "item": "wheel-of-fate", "note": "Killer party members." }, { "item": "silver-silk", "count": 10, "note": "Killer party members." }],
+        "mummy": [{ "item": "wheel-of-fate", "chance": 0.15 }]
+      },
+      "requirements": { "itemPoints": 2050, "register": "Arena Manager" }
+    },
+    "poison-temple-po": {
+      "name": "Poison Temple",
+      "servers": ["po"],
+      "kind": "unique",
+      "summary": "Job-only area where three uniques spawn at once.",
+      "description": [
+        "Three uniques spawn at the same time, one on each circular platform: North West, South West and South East.",
+        "Enter through the Tunnel of Abyss teleporters. Entry is only open while the uniques spawn, so wait at a teleporter before the event starts.",
+        "Strategy: pick one platform with your party instead of running between all three. Expect other job players at every platform."
+      ],
+      "rewards": {
+        "unique": [
+          { "item": "d14-magic-proof-stone", "note": "Chance to drop." },
+          { "item": "wheel-item", "count": 5 },
+          { "item": "gold-pile", "count": 6 },
+          { "item": "magic-pop-card", "count": 4 },
+          { "item": "premium-magic-pop-card", "count": 3 },
+          { "item": "d14-magic-equipment", "note": "Chance to drop." },
+          { "item": "diamond-coin", "count": 5, "delivery": "inventory" },
+          { "item": "sailor-points", "count": 50, "delivery": "inventory" }
+        ]
+      },
+      "requirements": { "jobSuit": true, "job": "any" }
+    },
+    "sailors-clash-po": {
+      "name": "Sailors Clash",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "A team-based PvP arena event on a large scale. Claim boxes to win!",
+      "description": ["A team PvP arena event.", "Loot boxes spawn three times during the match: at 09:30 (right at the start), 06:20 and 03:10 on the match timer.", "Strategy: be near the boxes at those times. Winning the fight around a box is often worth more than chasing kills."],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 10 }, { "item": "coin-of-courage", "count": 7 }],
+        "draw": [{ "item": "diamond-coin", "count": 6 }, { "item": "coin-of-courage", "count": 4 }],
+        "defeat": [{ "item": "diamond-coin", "count": 6 }, { "item": "coin-of-courage", "count": 4 }]
+      },
+      "requirements": { "itemPoints": 2050, "register": "Arena Manager" }
+    },
+    "unique-clash-po": {
+      "name": "Unique Clash",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "A team-based PvP arena event on a large scale, focus down uniques to win!",
+      "description": ["A team PvP arena event with unique monsters on the map.", "Strategy: fight for the uniques as a team. A split team often loses both the unique and the fight."],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 10 }, { "item": "coin-of-courage", "count": 7 }],
+        "draw": [{ "item": "diamond-coin", "count": 6 }, { "item": "coin-of-courage", "count": 4 }],
+        "defeat": [{ "item": "diamond-coin", "count": 6 }, { "item": "coin-of-courage", "count": 4 }]
+      },
+      "requirements": { "itemPoints": 2050, "register": "Arena Manager" }
+    },
+    "styria-clash-po": {
+      "name": "Styria Clash",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "Job-themed team PvP arena; Traders & Hunters vs. Thieves!",
+      "description": ["A job-themed team PvP arena event. Wear your job suit.", "Loot boxes spawn three times during the match: at 09:30 (right at the start), 06:20 and 03:10 on the match timer.", "Strategy: be near the boxes at those times. Winning the fight around a box is often worth more than chasing kills."],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 12 }, { "item": "coin-of-courage", "count": 7 }],
+        "draw": [{ "item": "diamond-coin", "count": 7 }, { "item": "coin-of-courage", "count": 4 }],
+        "defeat": [{ "item": "diamond-coin", "count": 7 }, { "item": "coin-of-courage", "count": 4 }]
+      },
+      "requirements": { "itemPoints": 2050, "jobSuit": true, "register": "Arena Manager" }
+    },
+    "carnage-arena-po": {
+      "name": "Carnage Arena",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "Slaughter your enemies in a massive solo deathmatch!",
+      "description": ["A free-for-all PvP arena. Everyone fights alone, and each kill earns bonus rewards on top of the match result.", "Strategy: join fights that have already started and finish weakened players. Staying alive longer gives you more chances to score."],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 10 }, { "item": "coin-of-courage", "count": 2 }],
+        "kill": [{ "item": "coin-of-courage", "count": 1, "max": 5 }],
+        "draw": [{ "item": "diamond-coin", "count": 7 }, { "item": "coin-of-courage", "count": 1 }],
+        "defeat": [{ "item": "diamond-coin", "count": 7 }, { "item": "coin-of-courage", "count": 1 }]
+      },
+      "requirements": { "itemPoints": 2050, "register": "Arena Manager" }
+    },
+    "carnage-party-po": {
+      "name": "Carnage Party",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "Jump in and prove your team-play prowess in a 4v4 free-for-all!",
+      "description": ["A team PvP arena where the game puts you into a random team, so you need no party.", "Every team has 2 CH and 2 EU players.", "Strategy: you meet your team at the start, so agree on a target quickly and stay together."],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 12 }, { "item": "coin-of-courage", "count": 10 }],
+        "draw": [{ "item": "diamond-coin", "count": 8 }, { "item": "coin-of-courage", "count": 7 }],
+        "defeat": [{ "item": "diamond-coin", "count": 8 }, { "item": "coin-of-courage", "count": 7 }]
+      },
+      "requirements": { "itemPoints": 2300, "register": "Arena Manager" }
+    },
+    "ghost-hunt-po": {
+      "name": "Ghost Hunt",
+      "servers": ["po"],
+      "kind": "pve",
+      "summary": "Form parties, defend positions, and hunt ghosts in a massive team deathmatch!",
+      "description": [
+        "A cooperative PvE event: players hunt ghost monsters with Talismans of Exorcism.",
+        "Buy the Talismans at the Grocery Shop before the event. Cancel all movement speed buffs before the event starts, or you can't take part.",
+        "Strategy: bring enough Talismans for the whole event, so you don't have to leave to buy more."
+      ],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 8 }, { "item": "coin-of-courage", "count": 6 }],
+        "draw": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }],
+        "defeat": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }]
+      },
+      "requirements": { "itemPoints": 2050, "register": "So Ok", "noSpeedBuffs": true, "notes": ["Talismans of Exorcism required (Grocery Shop)."] }
+    },
+    "ba-random-po": {
+      "name": "BA Random",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "Dive in and fight, no preparation needed!",
+      "description": ["Battle Arena where the game puts you into a random team.", "Good when you have no party: register alone and play."],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 8 }, { "item": "coin-of-courage", "count": 6 }],
+        "draw": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }],
+        "defeat": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }]
+      },
+      "requirements": { "notes": ["No Item Point requirement: matchmaking uses Item Points."] }
+    },
+    "ba-party-po": {
+      "name": "BA Party",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "Form your own party ahead of time and join the fun!",
+      "description": ["Battle Arena where you enter with your own party.", "Strategy: a party that plays together often wins against random teams, so agree on roles before the match."],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 8 }, { "item": "coin-of-courage", "count": 6 }],
+        "draw": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }],
+        "defeat": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }]
+      },
+      "requirements": { "notes": ["No Item Point requirement: matchmaking uses Item Points."] }
+    },
+    "ba-guild-po": {
+      "name": "BA Guild",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "Gather your guild and prove your strength!",
+      "description": ["Battle Arena where you enter with your guild.", "The Guild Master or a deputy registers the members, so be online and ready before registration closes."],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 8 }, { "item": "coin-of-courage", "count": 6 }],
+        "draw": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }],
+        "defeat": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }]
+      },
+      "requirements": { "itemPoints": 2300, "guild": true, "register": "Arena Manager", "notes": ["The Guild Master or a deputy registers the members."] }
+    },
+    "ba-flag-po": {
+      "name": "BA Flag",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "Fight your enemies and capture the flag!",
+      "description": ["Battle Arena in capture-the-flag mode.", "Strategy: split your team into attackers and defenders, so your own flag is never left alone."],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 8 }, { "item": "coin-of-courage", "count": 6 }],
+        "draw": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }],
+        "defeat": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }]
+      },
+      "requirements": { "notes": ["No Item Point requirement: matchmaking uses Item Points."] }
+    },
+    "ba-job-po": {
+      "name": "BA Job",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "Battle Arena in Job Mode, equip your suit!",
+      "description": ["Battle Arena in job-themed mode. Wear your job suit."],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 8 }, { "item": "coin-of-courage", "count": 6 }],
+        "draw": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }],
+        "defeat": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }]
+      },
+      "requirements": { "notes": ["No Item Point requirement: matchmaking uses Item Points."] }
+    },
+    "sa-solo-po": {
+      "name": "SA Solo",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "Solo Survival Arena; show them who's strongest!",
+      "description": ["Survival Arena where you fight alone.", "Each season grants rewards for up to 40 games. The limit carries over to the next season."],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 2 }, { "item": "coin-of-combativeness-solo", "count": 6 }],
+        "kill": [{ "item": "diamond-coin", "count": 1 }],
+        "draw": [{ "item": "diamond-coin", "count": 1 }, { "item": "coin-of-combativeness-solo", "count": 3 }],
+        "defeat": [{ "item": "diamond-coin", "count": 1 }, { "item": "coin-of-combativeness-solo", "count": 3 }]
+      },
+      "requirements": { "itemPoints": 2300 }
+    },
+    "sa-party-po": {
+      "name": "SA Party",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "Party Survival Arena; party up and dominate!",
+      "description": ["Survival Arena where you fight with your party.", "Each season grants rewards for up to 40 games. The limit carries over to the next season."],
+      "rewards": {
+        "win": [{ "item": "diamond-coin", "count": 4 }, { "item": "coin-of-combativeness-party", "count": 6 }],
+        "draw": [{ "item": "diamond-coin", "count": 2 }, { "item": "coin-of-combativeness-party", "count": 3 }],
+        "defeat": [{ "item": "diamond-coin", "count": 2 }, { "item": "coin-of-combativeness-party", "count": 3 }]
+      },
+      "requirements": { "itemPoints": 2300 }
+    },
+    "anubis-isis-po": {
+      "name": "Anubis & Isis",
+      "servers": ["po"],
+      "kind": "unique",
+      "summary": "Job Temple bosses Anubis and Isis; entrance at Salt Post in Alexandria.",
+      "description": ["A Job Temple unique boss encounter with Anubis and Isis. Wear your job suit.", "The Job Temple entrance is at Salt Post in Alexandria."],
+      "rewards": {
+        "unique": [
+          { "item": "d14-magic-proof-stone", "note": "Chance to drop." },
+          { "item": "wheel-item", "count": 5 },
+          { "item": "gold-pile", "count": 6 },
+          { "item": "magic-pop-card", "count": 4 },
+          { "item": "premium-magic-pop-card", "count": 3 },
+          { "item": "d14-magic-equipment", "note": "Chance to drop." },
+          { "item": "diamond-coin", "count": 5, "delivery": "inventory" },
+          { "item": "sailor-points", "count": 50, "delivery": "inventory" }
+        ]
+      },
+      "requirements": { "jobSuit": true }
+    },
+    "selket-neith-po": {
+      "name": "Selket & Neith",
+      "servers": ["po"],
+      "kind": "unique",
+      "summary": "Job Temple bosses Selket and Neith; entrance at Salt Post in Alexandria.",
+      "description": ["A Job Temple unique boss encounter with Selket and Neith. Wear your job suit.", "The Job Temple entrance is at Salt Post in Alexandria."],
+      "rewards": {
+        "unique": [
+          { "item": "d14-magic-proof-stone", "note": "Chance to drop." },
+          { "item": "wheel-item", "count": 5 },
+          { "item": "gold-pile", "count": 6 },
+          { "item": "magic-pop-card", "count": 4 },
+          { "item": "premium-magic-pop-card", "count": 3 },
+          { "item": "d14-magic-equipment", "note": "Chance to drop." },
+          { "item": "diamond-coin", "count": 5, "delivery": "inventory" },
+          { "item": "sailor-points", "count": 50, "delivery": "inventory" }
+        ]
+      },
+      "requirements": { "jobSuit": true }
+    },
+    "haroeris-seth-po": {
+      "name": "Haroeris & Seth",
+      "servers": ["po"],
+      "kind": "unique",
+      "summary": "Job Temple: two Egyptian uniques of rising difficulty.",
+      "description": ["A Job Temple encounter with three shadow uniques of rising difficulty: Shadow Eris, Shadow Haroeris and Shadow Seth. Wear your job suit.", "The Job Temple entrance is at Salt Post in Alexandria.", "Strategy: save potions and your strongest skills for the last boss."],
+      "rewards": {
+        "shadow-eris": [
+          { "item": "d14-magic-proof-stone", "note": "Chance to drop." },
+          { "item": "wheel-item", "count": 3 },
+          { "item": "gold-pile", "count": 6 },
+          { "item": "magic-pop-card", "count": 4 },
+          { "item": "premium-magic-pop-card", "count": 3 },
+          { "item": "d14-magic-equipment", "note": "Chance to drop." },
+          { "item": "diamond-coin", "count": 3, "delivery": "inventory" },
+          { "item": "sailor-points", "count": 30, "delivery": "inventory" }
+        ],
+        "shadow-haroeris": [
+          { "item": "d14-magic-proof-stone", "note": "Chance to drop." },
+          { "item": "wheel-item", "count": 6 },
+          { "item": "gold-pile", "count": 7 },
+          { "item": "d14-magic-equipment", "note": "Chance to drop." },
+          { "item": "diamond-coin", "count": 6, "delivery": "inventory" },
+          { "item": "sailor-points", "count": 60, "delivery": "inventory" }
+        ],
+        "shadow-seth": [
+          { "item": "d14-magic-proof-stone", "note": "Chance to drop." },
+          { "item": "wheel-item", "count": 8 },
+          { "item": "gold-pile", "count": 8 },
+          { "item": "magic-pop-card", "count": 4 },
+          { "item": "premium-magic-pop-card", "count": 3 },
+          { "item": "d14-magic-equipment", "note": "Chance to drop." },
+          { "item": "diamond-coin", "count": 7, "delivery": "inventory" },
+          { "item": "sailor-points", "count": 70, "delivery": "inventory" }
+        ]
+      },
+      "requirements": { "jobSuit": true }
+    },
+    "fortress-war-po": {
+      "name": "Fortress War",
+      "servers": ["po"],
+      "kind": "siege",
+      "summary": "Weekly guild siege: conquer a fortress and collect its towns' tax.",
+      "description": [
+        "A weekly guild-vs-guild siege that lasts 60 minutes. The guild that conquers a fortress earns tax income from its towns.",
+        "Fortresses: Jangan, and Bandit (max. 2350 Item Points). Registration stays open until 19:30 GMT+2.",
+        "Dismiss your Pick Pet and Fellow Pet before you teleport into the fortress area."
+      ],
+      "rewards": { "win": [{ "item": "tax-income" }] },
+      "requirements": { "guild": true, "notes": ["Pick Pet and Fellow Pet must both be dismissed to teleport into the fortress areas.", "Bandit Fortress: 2350 Item Points at most."] }
+    },
+    "capture-the-flag-po": {
+      "name": "Capture the Flag",
+      "servers": ["po"],
+      "kind": "arena",
+      "summary": "Capture-the-flag PvP for beginners!",
+      "description": ["A capture-the-flag PvP event only for characters from level 60 to 120.", "Trade 10 Ice Trophies at Event So-Ok for one random reward."],
+      "rewards": {
+        "win": [
+          { "item": "exp-booster-200", "note": "2 hours." },
+          { "item": "sp-booster-200", "note": "2 hours." },
+          { "item": "ice-trophy", "count": 20 }
+        ],
+        "draw": [
+          { "item": "exp-booster-200", "note": "1 hour." },
+          { "item": "sp-booster-200", "note": "1 hour." },
+          { "item": "ice-trophy", "count": 10 }
+        ],
+        "defeat": [
+          { "item": "exp-booster-200", "note": "1 hour." },
+          { "item": "sp-booster-200", "note": "1 hour." },
+          { "item": "ice-trophy", "count": 10 }
+        ],
+        "trophy-exchange": [
+          { "item": "faded-bead", "chance": 0.25 },
+          { "item": "magic-pop-card", "chance": 0.2 },
+          { "item": "d11-magic-stone-coupon", "chance": 0.15 },
+          { "item": "d11-attribute-stone-coupon", "chance": 0.1 },
+          { "item": "premium-magic-pop-card", "chance": 0.1 },
+          { "item": "d11-weapon-elixir-coupon", "chance": 0.05 },
+          { "item": "d11-shield-elixir-coupon", "chance": 0.05 },
+          { "item": "d11-protector-elixir-coupon", "chance": 0.05 },
+          { "item": "d11-accessory-elixir-coupon", "chance": 0.05 }
+        ]
+      },
+      "requirements": { "level": { "min": 60, "max": 120 } }
+    },
+    "special-trade-1h-po": {
+      "name": "Special Trade (1 hour)",
+      "servers": ["po"],
+      "kind": "trade",
+      "summary": "All special trade routes are open for an hour.",
+      "description": [
+        "During a Special Trade, every special trade route is open. See the jobbing guide on Sailor's website for the routes.",
+        "Times (GMT+2): 02:00-03:00 daily, 15:00-16:00 (2 hours on Sunday), 20:00-22:00 (not on Sunday).",
+        "Strategy: buy your goods and be at the start of your route before the event begins, so you use the whole hour."
+      ],
+      "rewards": { "participation": [{ "item": "trade-profit" }] },
+      "requirements": { "job": "trader" }
+    },
+    "special-trade-2h-po": {
+      "name": "Special Trade (2 hours)",
+      "servers": ["po"],
+      "kind": "trade",
+      "summary": "All special trade routes are open for two hours.",
+      "description": [
+        "During a Special Trade, every special trade route is open. See the jobbing guide on Sailor's website for the routes.",
+        "Times (GMT+2): 02:00-03:00 daily, 15:00-16:00 (2 hours on Sunday), 20:00-22:00 (not on Sunday).",
+        "Strategy: two hours are enough for more than one run, so plan a route that ends near the next start."
+      ],
+      "rewards": { "participation": [{ "item": "trade-profit" }] },
+      "requirements": { "job": "trader" }
+    },
+    "fence-trade-po": {
+      "name": "Fence Trade",
+      "servers": ["po"],
+      "kind": "trade",
+      "summary": "Special Trade for thieves, jump into Thief Town!",
+      "description": [
+        "Fence Trades are Special Trades for thieves. They usually start one hour after a Special Trade. See the jobbing guide on Sailor's website.",
+        "Times (GMT+2): Thu, Fri, Sat and Sun, 03:00-04:00 and 16:00-17:00.",
+        "You need thief level 13 or higher."
+      ],
+      "rewards": { "participation": [{ "item": "trade-profit" }] },
+      "requirements": { "job": "thief", "notes": ["Thief level 13 or higher."] }
+    },
+    "calendar-reset-po": {
+      "name": "Calendar Reset",
+      "servers": ["po"],
+      "kind": "reset",
+      "summary": "The attendance calendar can be claimed again.",
+      "description": ["The Attendance Reward Calendar resets once a day and can be claimed again.", "Claim it every day: once the calendar ends, its rewards can no longer be claimed."],
+      "rewards": { "daily": [{ "item": "attendance-reward" }] },
+      "requirements": { "notes": ["Once a day."] }
+    },
+    "genie-reset-po": {
+      "name": "Genie Reset",
+      "servers": ["po"],
+      "kind": "reset",
+      "summary": "The daily Genie Quest resets.",
+      "description": ["Genie Reset resets the Genie Quest and the Genie Quest Manager. It is a daily quest that helps you gear up.", "The reward depends on your level, from D11 Egyptian equipment at level 71 up to D12/D13 Legend equipment at level 111-130.", "If you outlevel the quest, you may have to abandon it and take it again."],
+      "rewards": {
+        "daily": [{ "item": "genie-equipment" }]
+      },
+      "rewardNotes": [
+        "Lv 71-90: D11 Egy A and Egy B equipment.",
+        "Lv 91-100: D11 Egy A, Egy B and D12 Magic equipment.",
+        "Lv 101-110: D11 Egy A, Egy B and D12 Magic, Rare and Legend equipment.",
+        "Lv 111-130: D12/D13 Magic, Rare and Legend equipment."
+      ],
+      "requirements": { "notes": ["Once a day."] }
+    },
+    "balloon-carnival-po": {
+      "name": "Balloon Carnival",
+      "servers": ["po"],
+      "kind": "seasonal",
+      "summary": "Collect Rubber Pieces from monsters and trade them with Jooa.",
+      "description": [
+        "Carnival Manager Jooa collects Rubber Pieces. Monsters of every kind drop them all over the world.",
+        "Defeat monsters, collect Rubber Pieces and trade them with Jooa in any town for rewards.",
+        "All rewards except Avatar and Pet expire when the event ends."
+      ],
+      "rewards": { "exchange": [{ "item": "carnival-reward" }] },
+      "rewardNotes": ["See the event page for the full list.", "All rewards except Avatar and Pet expire when the event ends (May 31st)."],
+      "links": [{ "label": "Balloon Carnival event page", "url": "https://pe.sailor-online.com/en/knowledgebase/balloon-carnival-event" }],
+      "requirements": { "register": "Carnival Manager Jooa", "notes": ["Speak to Jooa in any town during the event to get Balloons."] }
     }
   }
 }
