@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "serial": 1797117216,
+  "serial": 1797151220,
   "app": {
-    "version": "1.0.10",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.10/SailorCompanion-Setup-1.0.10.exe",
-    "sha256": "ef792ea7ae7aeb20f17edb4daf304e5e8e4a3075b01ccd9384540afc0ae65997",
-    "size": 47147570,
-    "notes": "Events lists the events you follow first and the rest below. Gentler schedule checks when GitHub is busy, and steadier settings loading."
+    "version": "1.0.11",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.11/SailorCompanion-Setup-1.0.11.exe",
+    "sha256": "aa9bce409c1e3a726236b74b0025e62c2a2b6770c5b71bf1c2acf86ef7c83a2b",
+    "size": 46983717,
+    "notes": "Harbor is redesigned: four picture panels, both Elitepvpers server threads, and Sailor Academy is live."
   },
   "modules": [
     {
