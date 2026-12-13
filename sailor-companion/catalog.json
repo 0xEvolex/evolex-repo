@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "serial": 1797151220,
+  "serial": 1797152793,
   "app": {
-    "version": "1.0.11",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.11/SailorCompanion-Setup-1.0.11.exe",
-    "sha256": "aa9bce409c1e3a726236b74b0025e62c2a2b6770c5b71bf1c2acf86ef7c83a2b",
-    "size": 46983717,
-    "notes": "Harbor is redesigned: four picture panels, both Elitepvpers server threads, and Sailor Academy is live."
+    "version": "1.0.12",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.12/SailorCompanion-Setup-1.0.12.exe",
+    "sha256": "a9337acf9e0919fede0ab064f23dfde23a4781e6fe24021db270834a3205bae5",
+    "size": 46993446,
+    "notes": "Small installer update: each update now keeps a setup log, to track down update problems."
   },
   "modules": [
     {
