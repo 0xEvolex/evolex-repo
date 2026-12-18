@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "serial": 1797598041,
+  "serial": 1797604037,
   "app": {
-    "version": "1.0.14",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.14/SailorCompanion-Setup-1.0.14.exe",
-    "sha256": "09eac46fe5b61356cdcb5e0da5d4fe6dea4cad193b7f6062bfb5fd9733992d8b",
-    "size": 46984595,
-    "notes": "Sailor Fixer is no longer part of Companion and is removed on update. SRO Hider 2.2.0 warns when the game runs as administrator and can restart Companion as administrator."
+    "version": "1.0.15",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.15/SailorCompanion-Setup-1.0.15.exe",
+    "sha256": "f18bba797ad9deb3e9eab06c3a9ceda56131b01ce870a62803c8bdffc4ad3e6e",
+    "size": 46979467,
+    "notes": "Harbor links both Sailor Online websites: 130 CAP (pe.sailor-online.com) and 90 CAP (po.sailor-online.com)."
   },
   "modules": [
     {
