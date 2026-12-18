@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "serial": 1797597956,
+  "serial": 1797598041,
   "app": {
-    "version": "1.0.12",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.12/SailorCompanion-Setup-1.0.12.exe",
-    "sha256": "a9337acf9e0919fede0ab064f23dfde23a4781e6fe24021db270834a3205bae5",
-    "size": 46993446,
-    "notes": "Small installer update: each update now keeps a setup log, to track down update problems."
+    "version": "1.0.14",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.14/SailorCompanion-Setup-1.0.14.exe",
+    "sha256": "09eac46fe5b61356cdcb5e0da5d4fe6dea4cad193b7f6062bfb5fd9733992d8b",
+    "size": 46984595,
+    "notes": "Sailor Fixer is no longer part of Companion and is removed on update. SRO Hider 2.2.0 warns when the game runs as administrator and can restart Companion as administrator."
   },
   "modules": [
     {
