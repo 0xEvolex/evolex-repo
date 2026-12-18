@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "serial": 1797152793,
+  "serial": 1797597956,
   "app": {
     "version": "1.0.12",
     "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.12/SailorCompanion-Setup-1.0.12.exe",
@@ -32,11 +32,11 @@
       "name": "SRO Hider",
       "author": "Evolex",
       "description": "Hide and show Silkroad clients without closing them, from Companion, the tray or Ctrl+Alt+H.",
-      "version": "2.1.5",
-      "url": "hider-2.1.5.zip",
-      "sha256": "816a8f734e47c25ba7a5eed98ddde8571e3e9677fd4da3456d1ee6c62d4bb59d",
-      "size": 17708,
-      "minHostVersion": "0.4.0",
+      "version": "2.2.0",
+      "url": "hider-2.2.0.zip",
+      "sha256": "95ad4882aa01ef29b4d45ac171365551fa27cacd6155a5c0cd2f863718683a98",
+      "size": 18592,
+      "minHostVersion": "1.0.13",
       "requiresAdmin": false,
       "permissions": [
         "Hide and show your game clients",
@@ -59,21 +59,6 @@
         "Keeps watching while the game is minimized",
         "Your own alarm sound",
         "Optional PC shutdown after a crash"
-      ]
-    },
-    {
-      "id": "fixer",
-      "name": "Sailor Fixer",
-      "author": "Evolex & Luminescence",
-      "description": "Fixes common Silkroad client problems in a few clicks.",
-      "version": "3.1.2",
-      "url": "fixer-3.1.2.zip",
-      "sha256": "96c8329bea18816321772b403bb5af043ccd6838b11a293d3cb16aef8463706d",
-      "size": 26927888,
-      "minHostVersion": "0.1.0",
-      "requiresAdmin": true,
-      "permissions": [
-        "Starts Sailor Fixer with administrator rights (Windows asks first)"
       ]
     }
   ]
