@@ -159,7 +159,7 @@
         "unique": [{ "item": "wheel-of-fate", "note": "Killer party members." }, { "item": "silver-silk", "count": 10, "note": "Killer party members." }],
         "mummy": [{ "item": "wheel-of-fate", "chance": 0.15 }]
       },
-      "requirements": { "itemPoints": 2050, "register": "Arena Manager" }
+      "requirements": { "itemPoints": 2250, "register": "Arena Manager" }
     },
     "poison-temple": {
       "name": "Poison Temple",
@@ -196,7 +196,7 @@
         "draw": [{ "item": "diamond-coin", "count": 6 }, { "item": "coin-of-courage", "count": 4 }],
         "defeat": [{ "item": "diamond-coin", "count": 6 }, { "item": "coin-of-courage", "count": 4 }]
       },
-      "requirements": { "itemPoints": 2050, "register": "Arena Manager" }
+      "requirements": { "itemPoints": 2250, "register": "Arena Manager" }
     },
     "unique-clash": {
       "name": "Unique Clash",
@@ -209,7 +209,7 @@
         "draw": [{ "item": "diamond-coin", "count": 6 }, { "item": "coin-of-courage", "count": 4 }],
         "defeat": [{ "item": "diamond-coin", "count": 6 }, { "item": "coin-of-courage", "count": 4 }]
       },
-      "requirements": { "itemPoints": 2050, "register": "Arena Manager" }
+      "requirements": { "itemPoints": 2250, "register": "Arena Manager" }
     },
     "styria-clash": {
       "name": "Styria Clash",
@@ -222,7 +222,7 @@
         "draw": [{ "item": "diamond-coin", "count": 7 }, { "item": "coin-of-courage", "count": 4 }],
         "defeat": [{ "item": "diamond-coin", "count": 7 }, { "item": "coin-of-courage", "count": 4 }]
       },
-      "requirements": { "itemPoints": 2050, "jobSuit": true, "register": "Arena Manager" }
+      "requirements": { "itemPoints": 2250, "jobSuit": true, "register": "Arena Manager" }
     },
     "carnage-arena": {
       "name": "Carnage Arena",
@@ -236,7 +236,7 @@
         "draw": [{ "item": "diamond-coin", "count": 7 }, { "item": "coin-of-courage", "count": 1 }],
         "defeat": [{ "item": "diamond-coin", "count": 7 }, { "item": "coin-of-courage", "count": 1 }]
       },
-      "requirements": { "itemPoints": 2050, "register": "Arena Manager" }
+      "requirements": { "itemPoints": 2250, "register": "Arena Manager" }
     },
     "carnage-party": {
       "name": "Carnage Party",
@@ -249,7 +249,7 @@
         "draw": [{ "item": "diamond-coin", "count": 8 }, { "item": "coin-of-courage", "count": 7 }],
         "defeat": [{ "item": "diamond-coin", "count": 8 }, { "item": "coin-of-courage", "count": 7 }]
       },
-      "requirements": { "itemPoints": 2300, "register": "Arena Manager" }
+      "requirements": { "itemPoints": 2400, "register": "Arena Manager" }
     },
     "ghost-hunt": {
       "name": "Ghost Hunt",
@@ -266,7 +266,7 @@
         "draw": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }],
         "defeat": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }]
       },
-      "requirements": { "itemPoints": 2050, "register": "So Ok", "noSpeedBuffs": true, "notes": ["Talismans of Exorcism required (Grocery Shop)."] }
+      "requirements": { "itemPoints": 2250, "register": "So Ok", "noSpeedBuffs": true, "notes": ["Talismans of Exorcism required (Grocery Shop)."] }
     },
     "ba-random": {
       "name": "BA Random",
@@ -305,7 +305,7 @@
         "draw": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }],
         "defeat": [{ "item": "diamond-coin", "count": 5 }, { "item": "coin-of-courage", "count": 3 }]
       },
-      "requirements": { "itemPoints": 2300, "guild": true, "register": "Arena Manager", "notes": ["The Guild Master or a deputy registers the members."] }
+      "requirements": { "itemPoints": 2400, "guild": true, "register": "Arena Manager", "notes": ["The Guild Master or a deputy registers the members."] }
     },
     "ba-flag": {
       "name": "BA Flag",
@@ -345,7 +345,7 @@
         "draw": [{ "item": "diamond-coin", "count": 1 }, { "item": "coin-of-combativeness-solo", "count": 3 }],
         "defeat": [{ "item": "diamond-coin", "count": 1 }, { "item": "coin-of-combativeness-solo", "count": 3 }]
       },
-      "requirements": { "itemPoints": 2300 }
+      "requirements": { "itemPoints": 2400 }
     },
     "sa-party": {
       "name": "SA Party",
@@ -358,7 +358,7 @@
         "draw": [{ "item": "diamond-coin", "count": 2 }, { "item": "coin-of-combativeness-party", "count": 3 }],
         "defeat": [{ "item": "diamond-coin", "count": 2 }, { "item": "coin-of-combativeness-party", "count": 3 }]
       },
-      "requirements": { "itemPoints": 2300 }
+      "requirements": { "itemPoints": 2400 }
     },
     "anubis-isis": {
       "name": "Anubis & Isis",
