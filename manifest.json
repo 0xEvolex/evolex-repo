@@ -75,14 +75,14 @@
   "Sailor Companion": {
     "product-name": "Sailor Companion",
     "file-description": "Sailor Companion - Hub for Evolex Silkroad tools",
-    "file-version": "1.0.15.0",
-    "product-version": "1.0.15.0",
+    "file-version": "1.0.16.0",
+    "product-version": "1.0.16.0",
     "company-name": "Evolex",
     "copyright": "© Evolex 2026",
     "trademarks": "Sailor Companion is a trademark of Evolex.",
-    "app_directory": "https://github.com/0xEvolex/evolex-repo/releases/tag/companion-v1.0.15",
+    "app_directory": "https://github.com/0xEvolex/evolex-repo/releases/tag/companion-v1.0.16",
     "app_download": "https://github.com/0xEvolex/evolex-repo/releases/latest/download/SailorCompanion-Setup.exe",
-    "sha256": "f18bba797ad9deb3e9eab06c3a9ceda56131b01ce870a62803c8bdffc4ad3e6e",
+    "sha256": "56f0360b2bba77adfca162d425b6f436f15571dec15fe1d6f5aafa30ab925529",
     "notes": "Installs and updates Sailor Events, SRO Hider and SRO Sleep from one place."
   },
   "SRO Aura": {

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "serial": 1798191751,
+  "serial": 1798192508,
   "app": {
-    "version": "1.0.15",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.15/SailorCompanion-Setup-1.0.15.exe",
-    "sha256": "f18bba797ad9deb3e9eab06c3a9ceda56131b01ce870a62803c8bdffc4ad3e6e",
-    "size": 46979467,
-    "notes": "Harbor links both Sailor Online websites: 130 CAP (pe.sailor-online.com) and 90 CAP (po.sailor-online.com)."
+    "version": "1.0.16",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.16/SailorCompanion-Setup-1.0.16.exe",
+    "sha256": "56f0360b2bba77adfca162d425b6f436f15571dec15fe1d6f5aafa30ab925529",
+    "size": 46978467,
+    "notes": "Uses much less CPU, above all while SRO Sleep is watching. Alarms, reminders and the overlay work as before."
   },
   "modules": [
     {
