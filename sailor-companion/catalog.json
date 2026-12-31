@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "serial": 1798192508,
+  "serial": 1798738205,
   "app": {
-    "version": "1.0.16",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.16/SailorCompanion-Setup-1.0.16.exe",
-    "sha256": "56f0360b2bba77adfca162d425b6f436f15571dec15fe1d6f5aafa30ab925529",
-    "size": 46978467,
-    "notes": "Uses much less CPU, above all while SRO Sleep is watching. Alarms, reminders and the overlay work as before."
+    "version": "1.0.17",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.17/SailorCompanion-Setup-1.0.17.exe",
+    "sha256": "39132a0cf0380252fec302095232f60075edac4a3c98847ea9096455dbbe5b1e",
+    "size": 46986729,
+    "notes": "Fixes \"Start with Windows\" showing On while Windows had Companion disabled in its Startup apps list. If Companion did not start with Windows for you, turn the setting on again under Settings > General."
   },
   "modules": [
     {
