@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "serial": 1798840605,
+  "serial": 1798843482,
   "app": {
     "version": "1.0.17",
     "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.17/SailorCompanion-Setup-1.0.17.exe",
@@ -32,14 +32,15 @@
       "name": "SRO Hider",
       "author": "Evolex",
       "description": "Hide and show Silkroad clients without closing them, from Companion, the tray or Ctrl+Alt+H.",
-      "version": "2.2.3",
-      "url": "hider-2.2.3.zip",
-      "sha256": "34a1db85123f542d2de3124e55b70dfd4cf6e62652d19b31f2a7848213353a82",
-      "size": 18977,
+      "version": "2.3.0",
+      "url": "hider-2.3.0.zip",
+      "sha256": "11037c44713742834191a38a0b258109eb363be0deaffd367e262e30cb8951fb",
+      "size": 28560,
       "minHostVersion": "1.0.13",
       "requiresAdmin": false,
       "permissions": [
         "Hide and show your game clients",
+        "Small picture, CPU, GPU and RAM of each client",
         "Optional hotkey Ctrl+Alt+H"
       ]
     },
@@ -48,10 +49,10 @@
       "name": "SRO Sleep",
       "author": "Evolex",
       "description": "Wakes you with an alarm when the game disconnects, your character dies or the client crashes.",
-      "version": "2.5.5",
-      "url": "sleep-2.5.5.zip",
-      "sha256": "2e433a91333d829fa2ad43a34f8ef4e3fb244bde195469b0823f93675b122f16",
-      "size": 157223,
+      "version": "2.5.6",
+      "url": "sleep-2.5.6.zip",
+      "sha256": "245af5b94c08c793409e67dda3dfde6177ddf7627ec02a6dd49963d2cff39a58",
+      "size": 157234,
       "minHostVersion": "1.0.0",
       "requiresAdmin": false,
       "permissions": [
