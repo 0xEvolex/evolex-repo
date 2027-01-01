@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "serial": 1798738205,
+  "serial": 1798840605,
   "app": {
     "version": "1.0.17",
     "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.17/SailorCompanion-Setup-1.0.17.exe",
@@ -32,10 +32,10 @@
       "name": "SRO Hider",
       "author": "Evolex",
       "description": "Hide and show Silkroad clients without closing them, from Companion, the tray or Ctrl+Alt+H.",
-      "version": "2.2.2",
-      "url": "hider-2.2.2.zip",
-      "sha256": "76cf3a95e44d550be743f5d2cbc06dc4714f3357a46482848163d7f6ab559d95",
-      "size": 18683,
+      "version": "2.2.3",
+      "url": "hider-2.2.3.zip",
+      "sha256": "34a1db85123f542d2de3124e55b70dfd4cf6e62652d19b31f2a7848213353a82",
+      "size": 18977,
       "minHostVersion": "1.0.13",
       "requiresAdmin": false,
       "permissions": [
