@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "serial": 1798843482,
+  "serial": 1798843937,
   "app": {
-    "version": "1.0.17",
-    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.17/SailorCompanion-Setup-1.0.17.exe",
-    "sha256": "39132a0cf0380252fec302095232f60075edac4a3c98847ea9096455dbbe5b1e",
-    "size": 46986729,
-    "notes": "Fixes \"Start with Windows\" showing On while Windows had Companion disabled in its Startup apps list. If Companion did not start with Windows for you, turn the setting on again under Settings > General."
+    "version": "1.0.18",
+    "url": "https://github.com/0xEvolex/evolex-repo/releases/download/companion-v1.0.18/SailorCompanion-Setup-1.0.18.exe",
+    "sha256": "d40bd5944051215ae3ebfe307276464a28c58f581096be400ebdf3899b7345fc",
+    "size": 46987698,
+    "notes": "Keeps SRO Hider's regular memory readings out of the Activity list. They stay in the log for support files."
   },
   "modules": [
     {
